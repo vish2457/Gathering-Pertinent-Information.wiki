@@ -1,0 +1,20 @@
+# GATHERING PERTINENT INFORMATION
+## EXISTING SOLUTIONS FOR GAME MACHINE
+1. Fuss ball
+2. Bowling
+3. Slot machine
+## DIY PROJECTS FOR GAME MACHINE:
+1. CANDY CLAW MACHINE-https://www.youtube.com/redirect?redir_token=9Kk9hIiveOERhPVrS0QUT_jcDnd8MTU0ODkxNjM2MEAxNTQ4ODI5OTYw&q=https%3A%2F%2Fthestempedia.com%2Fproject%2Fdiy-candy-claw-machine%2F&v=b-9VEFsxreg&event=video_description
+2. ELECTRIC FIRECRACKER- https://www.youtube.com/redirect?redir_token=9Kk9hIiveOERhPVrS0QUT_jcDnd8MTU0ODkxNjM2MEAxNTQ4ODI5OTYw&q=https%3A%2F%2Fthestempedia.com%2Fproject%2Fdiy-electric-firecracker%2F&v=b-9VEFsxreg&event=video_description
+3. BOXING ROBOT- https://www.youtube.com/redirect?redir_token=9Kk9hIiveOERhPVrS0QUT_jcDnd8MTU0ODkxNjM2MEAxNTQ4ODI5OTYw&q=https%3A%2F%2Fthestempedia.com%2Fproject%2Fdiy-boxing-robot%2F&v=b-9VEFsxreg&event=video_description
+4. TERRIFYING HALLOWEEN TOWN- https://www.youtube.com/redirect?redir_token=9Kk9hIiveOERhPVrS0QUT_jcDnd8MTU0ODkxNjM2MEAxNTQ4ODI5OTYw&q=https%3A%2F%2Fthestempedia.com%2Fproject%2Fdiy-projects-for-halloween-how-to-make-a-terrifying-halloween-town%2F&v=b-9VEFsxreg&event=video_description
+## COMPONENTS AND SUB-COMPONENTS USED:
+Sl.No|Electrical Components|Working Principle|Mechanical Components|
+-|-|-|-
+1| Arduino nano| Microcontroller| Push Buttons
+2| Nema17 Stepper| Excitation phase windings| Switch
+3| A4988 driver| microstepping|       -
+4| 0.96" OLED Display| Light emitting electrochemical cell(LEC)|     -
+ 
+
+
