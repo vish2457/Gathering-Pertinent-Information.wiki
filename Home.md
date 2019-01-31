@@ -28,3 +28,7 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
   
   ![a4988 driver](https://user-images.githubusercontent.com/46945391/52054049-3adbc100-2581-11e9-980f-b993767d81f1.jpg)
 
+4. oled 
+
+  ![oled](https://user-images.githubusercontent.com/46945391/52054163-9908a400-2581-11e9-8ec8-78c078f506de.jpg)
+
