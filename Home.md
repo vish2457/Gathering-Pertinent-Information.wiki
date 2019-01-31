@@ -38,4 +38,24 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
    basketball
 
   ![basketball](https://user-images.githubusercontent.com/46945391/52054693-58aa2580-2583-11e9-9157-facfb1b563de.jpg)
+
+
+   pinball
+   
+   
+
+
+   game 1
+   
+
+
+   
+
+
+   game 2
+   
+
+
+
+   
    
