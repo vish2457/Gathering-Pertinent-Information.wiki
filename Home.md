@@ -17,9 +17,11 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
 4| 0.96" OLED Display| Light emitting electrochemical cell(LEC)|     -
 
 1. aurdino
-![arduino-nano-1](https://user-images.githubusercontent.com/46945391/52053390-37dfd100-257f-11e9-9d77-bef8e0e23080.jpg)
+   
+  ![arduino-nano-1](https://user-images.githubusercontent.com/46945391/52053390-37dfd100-257f-11e9-9d77-bef8e0e23080.jpg)
  
 2. nema 17
+   
    ![nema17](https://user-images.githubusercontent.com/46945391/52053911-bbe68880-2580-11e9-865a-c3a5b3456c83.jpg)
 
 
