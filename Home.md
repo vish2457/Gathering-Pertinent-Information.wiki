@@ -24,4 +24,7 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
    
    ![nema17](https://user-images.githubusercontent.com/46945391/52053911-bbe68880-2580-11e9-865a-c3a5b3456c83.jpg)
 
+3. a4998
+  
+  ![a4988 driver](https://user-images.githubusercontent.com/46945391/52054049-3adbc100-2581-11e9-980f-b993767d81f1.jpg)
 
