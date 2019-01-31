@@ -49,6 +49,7 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
 
    game 1
    
+ ![game 1](https://user-images.githubusercontent.com/46945391/52054982-1d5c2680-2584-11e9-9ed8-37f5abe8dbaf.jpg)
 
 
    
