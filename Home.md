@@ -41,7 +41,9 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
 
 
    pinball
-   
+
+   ![pinball](https://user-images.githubusercontent.com/46945391/52054893-e554e380-2583-11e9-861d-e7a2ca7cd1d5.jpg)
+
    
 
 
