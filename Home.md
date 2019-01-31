@@ -15,6 +15,9 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
 2| Nema17 Stepper| Excitation phase windings| Switch
 3| A4988 driver| microstepping|       -
 4| 0.96" OLED Display| Light emitting electrochemical cell(LEC)|     -
+
+1. aurdino
+![arduino-nano-1](https://user-images.githubusercontent.com/46945391/52053390-37dfd100-257f-11e9-9d77-bef8e0e23080.jpg)
  
 
 
